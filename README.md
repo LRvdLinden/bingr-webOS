@@ -3,7 +3,7 @@
 Dezelfde Bingr als op Samsung TV, Android TV en Apple TV, als app voor **LG-smart-tv's met webOS** (webOS 4.0 en nieuwer, 2018+), met dezelfde Netflix-look en bediening met de gewone afstandsbediening of de **Magic Remote**.
 Je logt in met je Bingr-account (QR-code met je telefoon of een code op [bingr.online/koppelen](https://bingr.online/koppelen/)), en daarna staan je profielen, servers, Mijn lijst, voortgang, collecties en instellingen er gewoon: alles komt uit je account en synchroniseert met je andere apparaten.
 
-Wat erin zit is gelijk aan de Samsung TV-app: zie [bingr-android/tizen](https://github.com/LRvdLinden/bingr-android/tree/main/tizen#wat-erin-zit). Wijzigingen per build: [CHANGELOG.md](CHANGELOG.md) en [bingr.online/changelog](https://bingr.online/changelog/).
+Wat erin zit is gelijk aan de Samsung TV-app: zie [bingr-android/tizen](https://github.com/LRvdLinden/bingr-android/tree/main/tizen#wat-erin-zit). Wijzigingen per versie: [CHANGELOG.md](CHANGELOG.md) en [bingr.online/changelog](https://bingr.online/changelog/).
 
 ## Hoe deze repo werkt
 
